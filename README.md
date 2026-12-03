@@ -1,44 +1,53 @@
-DeveloperPortfolio
+# DeveloperPortfolio
 
-Welcome to my DeveloperPortfolio!
+## CSF Capstone Project
 
-This repository contains my hands-on practice and projects related to Linux, Shell Scripting, and Git.
+Name: Yashika Goswami
 
-Projects
+University: K. R. Mangalam University
 
-1. System Information Script
+Course: B.Tech CSE (Cybersecurity)
 
-- Collects basic system information.
-- Displays Linux system details.
-- Saves command output in a text file.
+## Project Overview
+This project demonstrates practical knowledge of
+Computer Science Fundamentals, Linux, Shell
+Scripting, Git, GitHub and REST APIs.
 
-2. Automated Backup Script
+## Project Structure
 
-- Creates compressed backups of a specified folder.
-- Generates backup files with timestamps.
-- Displays backup filename and file size.
+- Linux: System profile and Linux commands.
+- ShellScripts: System information and backup scripts.
+- API: GitHub API and JSONPlaceholder API responses.
+- Portfolio: Technical resume and cybersecurity roadmap.
+- Screenshots: Project demonstration screenshots.
+- index.html: Personal portfolio website.
 
-Technologies Used
+## Tools and Technologies
 
-- Linux
-- Bash Shell Scripting
-- Git
-- GitHub
+- Ubuntu (WSL2)
+- Bash
+- Git and GitHub
+- curl and jq
+- HTML and CSS
+- REST APIs and JSON
 
-Repository Structure
+## How to Run
 
-DeveloperPortfolio/
-│
-├── ShellScripts/
-│   ├── sysinfo.sh
-│   ├── sysinfo_output.txt
-│   └── backup.sh
-│
-├── Screenshots/
-│   └── backup_demo.png
-│
-└── README.md
+System information:
+bash ShellScripts/sysinfo.sh
 
-Author
+Folder backup:
+bash ShellScripts/backup.sh ~/DeveloperPortfolio
 
-Yashika Goswami
+## Learning Outcomes
+
+- Linux command-line operations
+- Shell scripting and automation
+- Version control using Git
+- REST API interaction
+- Professional portfolio development
+
+## Portfolio Website
+
+https://yashikagoswami96.github.io/DeveloperPortfolio/
+
