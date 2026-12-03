@@ -1,0 +1,22 @@
+====================================
+       SYSTEM INFORMATION REPORT
+====================================
+Name: Yashika Goswami
+Roll Number: 2601410053
+Date: Thu Dec  3 09:38:03 UTC 2026
+
+CPU INFORMATION
+CPU(s):                                  14
+Model name:                              Intel(R) Core(TM) Ultra 5 225U
+
+MEMORY INFORMATION
+Total Memory: 7.5Gi
+Used Memory: 555Mi
+
+TOP 3 PROCESSES BY CPU USAGE
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root          94  0.1  0.1  34924 12144 ?        Ss   08:52   0:04 /usr/lib/systemd/systemd-udevd
+root           1  0.0  0.1  24232 15412 ?        Ss   08:52   0:01 /sbin/init
+student      315  0.0  0.0   6268  5592 pts/0    Ss   08:52   0:00 -bash
+
+Report generated successfully.
